@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 10</title>
+  </head>
+  <body>
+    <h1>Ejercicio 10</h1>
+    <h5>
+      En una lista de palabras, el bibliotecario necesita saber cuál es la
+      palabra más larga en el archivo. Ayúdale a encontrarla. let palabras =
+      ["manzana", "banana", "cereza", "uva", "fresa"];
+    </h5>
+    <script>
+      let palabras = ["manzana", "banana", "cereza", "uva", "fresa"];
+
+      let palabraMasLarga = palabras[0];
+
+      for (let i = 1; i < palabras.length; i++) {
+        if (palabras[i].length > palabraMasLarga.length) {
+          palabraMasLarga = palabras[i];
+        }
+      }
+
+      console.log("La palabra más larga es:", palabraMasLarga);
+    </script>
+  </body>
+</html>

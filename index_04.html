@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 04</title>
+</head>
+<body>
+    <h1>Ejercicio 04</h1>
+    <h5> Dada una cadena de texto, cuenta cuántas vocales contiene.</h5>
+    <script>
+        function contarVocales(cadena) {
+            const vocales = 'aeiouAEIOU';
+            let contador = 0;
+
+            for (let char of cadena) {
+                if (vocales.includes(char)) {
+                    contador++;
+                }
+            }
+
+            return contador;
+        }
+
+        const texto = prompt("Introduce un texto:");
+        const numeroDeVocales = contarVocales(texto);
+        console.log(`La cadena contiene ${numeroDeVocales} vocales.`);
+    </script>
+</body>
+</html>

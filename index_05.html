@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 05</title>
+</head>
+<body>
+    <h1>Ejercicio 05</h1>
+    <h5>Dado un arreglo de números, encuentra el índice del número menor. </h5>
+    <script>
+        function indiceDelMenor(arr) {
+            if (arr.length === 0) return -1; 
+            let indiceMenor = 0; 
+
+            for (let i = 1; i < arr.length; i++) {
+                if (arr[i] < arr[indiceMenor]) {
+                    indiceMenor = i; 
+                }
+            }
+
+            return indiceMenor;
+        }
+        const numeros = [5, 3, 8, 9, 4];
+        const indice = indiceDelMenor(numeros);
+        console.log(`El índice del número menor es: ${indice}`);
+    </script>
+</body>
+</html>

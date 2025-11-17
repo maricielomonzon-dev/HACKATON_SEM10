@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 08</title>
+</head>
+<body>
+    <h1>Ejercicio 08</h1>
+    <h5>Cuenta cuántas veces aparece un carácter específico en una cadena de texto.</h5>
+    <script>
+        function contarCaracter(cadena, caracter) {
+            let contador = 0;
+            for (let i = 0; i < cadena.length; i++) {
+                if (cadena[i] === caracter) {
+                    contador++;
+                }
+            }
+            return contador;
+        }
+
+        const texto = prompt("Ingresa una cadena de texto:");
+        const charABuscar = prompt("Ingresa el carácter que deseas contar:");
+
+        if (charABuscar.length !== 1) {
+            alert("Por favor ingresa un solo carácter para buscar.");
+        } else {
+            const cantidad = contarCaracter(texto, charABuscar);
+            alert(`El carácter "${charABuscar}" aparece ${cantidad} veces en la cadena proporcionada.`);
+            console.log(`El carácter "${charABuscar}" aparece ${cantidad} veces en la cadena proporcionada.`);
+        }
+    </script>
+</body>
+</html>

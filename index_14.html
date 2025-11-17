@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 14</title>
+  </head>
+  <body>
+    <h1>Ejercicio 14</h1>
+    <script>
+      let boletos = [
+        { categoria: "adulto", cantidad: 10, precio: 20 },
+        { categoria: "niño", cantidad: 15, precio: 10 },
+        { categoria: "senior", cantidad: 5, precio: 15 },
+      ];
+
+      for (let i = 0; i < boletos.length; i++) {
+        let categoria = boletos[i].categoria;
+        let cantidad = boletos[i].cantidad;
+        let precio = boletos[i].precio;
+
+        let totalCategoria = cantidad * precio;
+
+        console.log(`Total recaudado por ${categoria}: $${totalCategoria}`);
+      }
+    </script>
+  </body>
+</html>

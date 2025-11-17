@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 15</title>
+  </head>
+  <body>
+    <h1>Ejercicio 15</h1>
+    <h5>
+      En un texto largo, se necesita contar cuántas palabras tienen más de 4
+      letras. "Esta es una frase de ejemplo que contiene algunas palabras
+      largas"
+    </h5>
+    <script>
+      function contarPalabrasLargas(texto, longitudMinima) {
+        const palabras = texto.split(/\s+/);
+        let contador = 0;
+
+        for (const palabra of palabras) {
+          if (palabra.length > longitudMinima) {
+            contador++;
+          }
+        }
+        return contador;
+      }
+
+      const textoEjemplo =
+        "Esta es una frase de ejemplo que contiene algunas palabras largas";
+      const longitudMinima = 4;
+      const numeroDePalabrasLargas = contarPalabrasLargas(
+        textoEjemplo,
+        longitudMinima
+      );
+
+      alert(
+        `El número de palabras con más de ${longitudMinima} letras es: ${numeroDePalabrasLargas}`
+      );
+      console.log(
+        `El número de palabras con más de ${longitudMinima} letras es: ${numeroDePalabrasLargas}`
+      );
+    </script>
+  </body>
+</html>

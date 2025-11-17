@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 06</title>
+</head>
+<body>
+    <h1>Ejercicio 06</h1>
+    <h5>Genera un arreglo con todos los divisores de un número dado. </h5>
+    <script>
+        function obtenerDivisores(num) {
+            const divisores = [];
+            for (let i = 1; i <= num; i++) {
+                if (num % i === 0) {
+                    divisores.push(i);
+                }
+            }
+            return divisores;
+        }
+        const numero = 28;
+        const divisoresDelNumero = obtenerDivisores(numero);
+        console.log(`Los divisores de ${numero} son: ${divisoresDelNumero.join(', ')}`);
+    </script>
+</body>
+</html>

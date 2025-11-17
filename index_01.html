@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio 01</title>
+  </head>
+  <body>
+    <h1>Ejercicio 01</h1>
+    <h5>
+      Crea un programa que solicite al usuario números, si lo que este introduce
+      es un número, guardarlo en un arreglo. Para terminar de preguntar al
+      usuario debe ingresar el número 0. Finalmente mostrar la lista de números
+      capturados en pantalla o en la consola.
+    </h5>
+    <script>
+      const numeros = [];
+      let entrada;
+
+      while (true) {
+        entrada = prompt("Ingresa un número (0 para terminar):");
+
+        let numero = Number(entrada);
+
+        if (isNaN(numero)) {
+          alert("Por favor, ingresa un número válido.");
+          continue; // vuelve a pedir otro número
+        }
+
+        if (numero === 0) {
+          break;
+        }
+
+        numeros.push(numero);
+      }
+      console.log("Números capturados:", numeros);
+      alert("Números capturados: " + numeros.join(", "));
+    </script>
+  </body>
+</html>

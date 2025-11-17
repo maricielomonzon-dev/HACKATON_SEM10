@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 03</title>
+</head>
+<body>
+    <h1>Ejercicio 03</h1>
+    <h5>Dado un arreglo, invierte el orden de sus elementos </h5>
+    <script>
+        let arreglo = [1, 2, 3, 4, 5];
+        console.log("Arreglo original: " + arreglo);
+
+        function invertirArreglo(arr) {
+            let arregloInvertido = [];
+            for (let i = arr.length - 1; i >= 0; i--) {
+                arregloInvertido.push(arr[i]);
+            }
+            return arregloInvertido;
+        }
+
+        let arregloRevertido = invertirArreglo(arreglo);
+        console.log("Arreglo invertido: " + arregloRevertido);
+    </script>
+</body>
+</html>
